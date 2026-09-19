@@ -1,0 +1,33 @@
+<?php
+declare(strict_types=1);
+
+return [
+    'app' => [
+        'name' => 'SolutionsIMPACT Certificate',
+        'env' => 'local',
+        'base_url' => 'http://127.0.0.1:8098',
+        'timezone' => 'Asia/Bangkok',
+        'session_name' => 'si_certificate_local',
+        'setup_key' => 'local-setup-only',
+    ],
+    'database' => [
+        'dsn' => 'sqlite:' . __DIR__ . '/storage/database.sqlite',
+        'username' => null,
+        'password' => null,
+        'options' => [],
+    ],
+    'uploads' => [
+        'directory' => __DIR__ . '/storage/uploads',
+        'max_bytes' => 10 * 1024 * 1024,
+        'max_pixels' => 20000000,
+        'max_dimension' => 10000,
+    ],
+    'api' => [
+        'max_body_bytes' => 2 * 1024 * 1024,
+        'max_batch_size' => 200,
+    ],
+    'imports' => [
+        'max_bytes' => 5 * 1024 * 1024,
+        'max_rows' => 5000,
+    ],
+];
