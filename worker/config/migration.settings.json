@@ -1,0 +1,28 @@
+{
+  "_comment": "Non-secret migration settings. Safe defaults: dry-run, no provider calls. Secrets (tokens/API keys) stay in the 600 env file, never here. Any value can be overridden by env var (see src/settings.js).",
+  "mode": "dry-run",
+  "wasabi": {
+    "endpoint": "https://s3.ap-southeast-1.wasabisys.com",
+    "region": "ap-southeast-1",
+    "bucket": "solutionsimpact"
+  },
+  "bunny": {
+    "libraryId": "REPLACE_WITH_BUNNY_LIBRARY_ID",
+    "cdnHostname": "REPLACE_WITH_SIGNED_HLS_HOSTNAME",
+    "maxOutputResolution": "720p"
+  },
+  "base44": {
+    "baseUrl": "https://base44-worker-endpoint.example"
+  },
+  "cutover": {
+    "liveProviderCallsEnabled": false,
+    "base44WriteBackEnabled": false,
+    "playbackSwitchToBunnyEnabled": false,
+    "deleteWasabiSourceAfterMigration": false
+  },
+  "dryRun": {
+    "fixturesFile": "fixtures/dry-run-jobs.json",
+    "outputDir": "dry-run-output",
+    "simulateFailureForKeys": []
+  }
+}

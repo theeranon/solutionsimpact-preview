@@ -1,0 +1,29 @@
+{
+  "name": "solutionsimpact-video-bunny-migration-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "healthcheck": "node src/healthcheck.js",
+    "base44:guard": "node src/base44ProjectGuard.js",
+    "base44:payload": "node src/exportBase44QueuePayload.js",
+    "base44:rollback-payload": "node src/exportBase44RollbackPayload.js",
+    "manifest:from-keys": "node src/buildMigrationManifest.js",
+    "plan:batches": "node src/planMigrationBatches.js",
+    "readiness:live": "node src/checkLiveReadiness.js",
+    "env:redact": "node src/redactEnvReport.js",
+    "smoke:bunny-fetch": "node src/smokeBunnyFetch.js",
+    "status:report": "node src/statusReport.js",
+    "validate:manifest": "node src/validateMigrationManifest.js",
+    "dry-run": "node src/dryRunCli.js",
+    "start": "node src/worker.js",
+    "test": "node --test",
+    "validate:env": "node src/validateEnvFile.js",
+    "verify:all": "node src/verifyAll.js",
+    "verify:safety": "node src/verifySafety.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.864.0",
+    "@aws-sdk/s3-request-presigner": "^3.1101.0"
+  }
+}

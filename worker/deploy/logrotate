@@ -1,0 +1,8 @@
+/var/log/video-bunny-migration-worker/*.log {
+  daily
+  rotate 14
+  compress
+  missingok
+  notifempty
+  copytruncate
+}

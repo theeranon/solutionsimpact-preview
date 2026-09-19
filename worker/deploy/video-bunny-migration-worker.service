@@ -1,0 +1,23 @@
+[Unit]
+Description=SolutionsIMPACT video Bunny migration worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=video-worker
+Group=video-worker
+WorkingDirectory=/opt/video-bunny-migration-worker
+EnvironmentFile=/etc/video-bunny-migration-worker/worker.env
+ExecStart=/usr/bin/node /opt/video-bunny-migration-worker/src/worker.js
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/tmp/video-bunny-migration-worker
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+{
+  "_comment": "Fixture Wasabi objects and Base44 jobs for local DRY-RUN. Fictional data; no provider is contacted.",
+  "jobs": [
+    { "id": "fx-001", "source_key": "onboard/module-1/welcome.mp4", "title": "welcome.mp4", "size_bytes": 52428800 },
+    { "id": "fx-002", "source_key": "onboard/module-2/leadership basics.mp4", "title": "leadership basics.mp4", "size_bytes": 157286400 },
+    { "id": "fx-003", "source_key": "onboard/module-3/missing-object.mp4", "title": "missing-object.mp4", "size_bytes": null },
+    { "id": "fx-004", "source_key": "onboard/module-4/encode-fails.mp4", "title": "encode-fails.mp4", "size_bytes": 1048576, "simulate": "encode_failed" }
+  ]
+}
