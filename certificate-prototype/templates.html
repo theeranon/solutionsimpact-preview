@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Templates | SolutionsIMPACT Certificate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-shell">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <img src="../assets/logo-mono-navy.svg" alt="SolutionsIMPACT" class="admin-logo">
+      <nav>
+        <a href="dashboard.html">Projects</a>
+        <a class="active" href="templates.html">Templates</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="api-clients.html">API Clients</a>
+        <a href="audit-logs.html">Audit Logs</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-top compact">
+        <div>
+          <p class="admin-kicker">Template Library</p>
+          <h1>Templates</h1>
+        </div>
+        <a class="primary-action" href="template-editor.html">Upload Template</a>
+      </header>
+
+      <section class="toolbar">
+        <input value="" placeholder="Search template">
+        <select><option>All types</option><option>e-learning</option><option>workshop</option><option>skill qualification</option><option>certified / rank</option></select>
+        <select><option>All orientation</option><option>A4 Landscape</option><option>A4 Portrait</option></select>
+      </section>
+
+      <section class="template-grid">
+        <a class="template-card" href="template-editor.html">
+          <div class="template-thumb landscape actual-template">
+            <img src="template-ai-youth.png" alt="AI Youth Landscape certificate template PNG">
+            <span class="file-badge">PNG</span>
+          </div>
+          <div class="template-meta">
+            <strong>AI Youth Landscape</strong>
+            <span>A4 landscape · PNG · v3 · used in 4 projects</span>
+          </div>
+        </a>
+
+        <a class="template-card" href="template-editor.html">
+          <div class="template-thumb portrait">
+            <div class="cert-border"></div>
+            <span class="mini-logo">SI</span>
+            <span class="mini-title">Certified Rank</span>
+            <span class="mini-name">Learner Full Name</span>
+            <span class="mini-no">CERT000951</span>
+            <span class="file-badge">JPG</span>
+          </div>
+          <div class="template-meta">
+            <strong>Certified Rank Portrait</strong>
+            <span>A4 portrait · v1 · used in 1 project</span>
+          </div>
+        </a>
+
+        <a class="template-card" href="template-editor.html">
+          <div class="template-thumb landscape alt">
+            <div class="cert-border"></div>
+            <span class="mini-logo">SI</span>
+            <span class="mini-title">Workshop Completion</span>
+            <span class="mini-name">Learner Full Name</span>
+            <span class="mini-no">CERT001004</span>
+            <span class="file-badge">PNG</span>
+          </div>
+          <div class="template-meta">
+            <strong>Workshop Standard</strong>
+            <span>A4 landscape · v2 · used in 8 projects</span>
+          </div>
+        </a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

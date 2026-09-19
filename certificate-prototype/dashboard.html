@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | SolutionsIMPACT Certificate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-shell">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <img src="../assets/logo-mono-navy.svg" alt="SolutionsIMPACT" class="admin-logo">
+      <nav>
+        <a class="active" href="dashboard.html">Projects</a>
+        <a href="templates.html">Templates</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="api-clients.html">API Clients</a>
+        <a href="audit-logs.html">Audit Logs</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-top">
+        <div>
+          <p class="admin-kicker">SolutionsIMPACT Certificate</p>
+          <h1>Projects</h1>
+        </div>
+        <a class="primary-action" href="project-new.html">Create Project</a>
+      </header>
+      <section class="metric-grid">
+        <div><span>Last Cert</span><strong>CERT000950</strong></div>
+        <div><span>Issued Today</span><strong>38</strong></div>
+        <div><span>Pending API</span><strong>4</strong></div>
+        <div><span>Active Projects</span><strong>7</strong></div>
+      </section>
+      <section class="table-panel">
+        <div class="panel-head">
+          <h2>Recent Projects</h2>
+          <a href="project-new.html">New</a>
+        </div>
+        <div class="data-row head"><span>Project</span><span>Template</span><span>Issued</span><span>Status</span></div>
+        <a class="data-row" href="project.html"><span>PRJ-2026-0001<br><small>AI Youth DSR</small></span><span>AI Youth Landscape</span><span>38</span><span>Active</span></a>
+        <a class="data-row" href="project.html"><span>PRJ-2026-0002<br><small>Workshop Batch</small></span><span>Workshop Standard</span><span>120</span><span>Draft</span></a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+

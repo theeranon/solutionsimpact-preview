@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project | SolutionsIMPACT Certificate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-shell">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <img src="../assets/logo-mono-navy.svg" alt="SolutionsIMPACT" class="admin-logo">
+      <nav>
+        <a class="active" href="dashboard.html">Projects</a>
+        <a href="templates.html">Templates</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="api-clients.html">API Clients</a>
+        <a href="audit-logs.html">Audit Logs</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-top compact">
+        <div>
+          <p class="admin-kicker">PRJ-2026-0001</p>
+          <h1>AI Youth DSR</h1>
+        </div>
+        <div class="inline-actions">
+          <a class="primary-action" href="print-preview.html">Preview Project Print</a>
+        </div>
+      </header>
+      <section class="project-strip">
+        <div><span>Type</span><strong>e-learning</strong></div>
+        <div><span>Template</span><strong>AI Youth Landscape</strong></div>
+        <div><span>Issued</span><strong>3 / 42</strong></div>
+        <div><span>Status</span><strong>Active</strong></div>
+      </section>
+      <section class="table-panel">
+        <div class="panel-head">
+          <div>
+            <h2>Participants</h2>
+            <p class="panel-sub">Select rows for bulk issue, print, void, or template override.</p>
+          </div>
+          <div class="inline-actions bulk-actions">
+            <a href="#">Import CSV</a>
+            <a href="#">Issue Selected</a>
+            <a href="print-preview.html">Preview Selected</a>
+            <a href="#">Override Template</a>
+          </div>
+        </div>
+        <div class="selection-bar"><strong>2 selected</strong><a href="#">Issue</a><a href="print-preview.html">Preview Print</a><a href="#">Override Template</a><a class="danger-action" href="#">Void</a></div>
+        <div class="data-row participant head"><span><input type="checkbox" checked> All</span><span>Name</span><span>Cert No.</span><span>Template</span><span>Status</span></div>
+        <div class="data-row participant"><span><input type="checkbox" checked></span><span>Learner Full Name</span><span>CERT000913</span><span>AI Youth Landscape</span><span>Issued</span></div>
+        <div class="data-row participant"><span><input type="checkbox" checked></span><span>Second Learner Name</span><span>CERT000914</span><span>AI Youth Landscape</span><span>Issued</span></div>
+        <div class="data-row participant"><span><input type="checkbox"></span><span>Third Learner Name</span><span>CERT000915</span><span>AI Youth Landscape</span><span>Issued</span></div>
+        <div class="data-row participant"><span><input type="checkbox"></span><span>Pending Learner</span><span>-</span><span>AI Youth Landscape</span><span>Ready</span></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

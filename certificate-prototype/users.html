@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Users & Permissions | SolutionsIMPACT Certificate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-shell">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <img src="../assets/logo-mono-navy.svg" alt="SolutionsIMPACT" class="admin-logo">
+      <nav>
+        <a href="dashboard.html">Projects</a>
+        <a href="templates.html">Templates</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="api-clients.html">API Clients</a>
+        <a href="audit-logs.html">Audit Logs</a>
+        <a class="active" href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-top">
+        <div>
+          <p class="admin-kicker">Settings</p>
+          <h1>Users & Permissions</h1>
+        </div>
+        <a class="primary-action" href="#">Add User</a>
+      </header>
+      <section class="table-panel">
+        <div class="data-row head"><span>User</span><span>Role Template</span><span>Overrides</span><span>Project Access</span></div>
+        <div class="data-row"><span>Aom</span><span>Issuer</span><span>Void: No</span><span>PRJ-2026-0001 only</span></div>
+        <div class="data-row"><span>Beam</span><span>Designer</span><span>Issue: No</span><span>Templates only</span></div>
+        <div class="data-row"><span>Admin</span><span>Super Admin</span><span>None</span><span>All projects</span></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+

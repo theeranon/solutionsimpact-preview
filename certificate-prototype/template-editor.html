@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Template Editor | SolutionsIMPACT Certificate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-shell">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <img src="../assets/logo-mono-navy.svg" alt="SolutionsIMPACT" class="admin-logo">
+      <nav>
+        <a href="dashboard.html">Projects</a>
+        <a class="active" href="templates.html">Templates</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="api-clients.html">API Clients</a>
+        <a href="audit-logs.html">Audit Logs</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-top compact">
+        <div>
+          <p class="admin-kicker">AI Youth Landscape · v3</p>
+          <h1>Template Editor</h1>
+        </div>
+        <div class="inline-actions">
+          <a class="secondary-action" href="templates.html">Back</a>
+          <a class="secondary-action" href="#">Preview Template</a>
+          <a class="primary-action" href="#">Save Version</a>
+        </div>
+      </header>
+      <section class="designer compact-designer">
+        <aside class="tool-panel">
+          <h2>Fields</h2>
+          <button>Name</button>
+          <button>Course</button>
+          <button>Date</button>
+          <button>Cert No.</button>
+          <button>QR</button>
+          <div class="settings-block">
+            <label>Background<input value="ai-youth-landscape.png"></label>
+            <label>Page<select><option>A4 Landscape</option><option>A4 Portrait</option></select></label>
+            <label>Unit<input value="millimeter" disabled></label>
+            <label>Snap<select><option>1 mm grid</option><option>0.5 mm grid</option></select></label>
+          </div>
+        </aside>
+        <div class="canvas-wrap">
+          <div class="certificate-canvas">
+            <div class="cert-border"></div>
+            <div class="field name-field">Learner Full Name</div>
+            <div class="field course-field">AI FOR YOUTH (DSR)</div>
+            <div class="field date-field">30 July 2026</div>
+            <div class="field no-field">CERT000913</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

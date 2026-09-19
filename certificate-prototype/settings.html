@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings | SolutionsIMPACT Certificate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-shell">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <img src="../assets/logo-mono-navy.svg" alt="SolutionsIMPACT" class="admin-logo">
+      <nav>
+        <a href="dashboard.html">Projects</a>
+        <a href="templates.html">Templates</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="api-clients.html">API Clients</a>
+        <a href="audit-logs.html">Audit Logs</a>
+        <a class="active" href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="admin-main settings-page">
+      <header class="admin-top compact">
+        <div><p class="admin-kicker">System configuration</p><h1>Settings</h1></div>
+        <a class="primary-action" href="#">Save Changes</a>
+      </header>
+
+      <div class="settings-list">
+        <section class="settings-section" id="access">
+          <div class="settings-section-head"><div><h2>Users & Permissions</h2><p>Role template, per-user override, project access</p></div><a class="secondary-action" href="users.html">Manage Users</a></div>
+        </section>
+
+        <section class="settings-section" id="numbering">
+          <div class="settings-section-head"><div><h2>Certificate Numbering</h2><p>One sequence shared across every project</p></div></div>
+          <div class="setting-row"><label for="prefix">Prefix</label><input id="prefix" value="CERT"><small>Example: CERT000913</small></div>
+          <div class="setting-row"><label for="digits">Digits</label><input id="digits" type="number" value="6"><small>Zero-padded running number</small></div>
+          <div class="setting-row"><label for="next">Next number</label><input id="next" type="number" value="917"><small>Locked after certificate issue</small></div>
+        </section>
+
+        <section class="settings-section" id="certificates">
+          <div class="settings-section-head"><div><h2>Certificate Rules</h2><p>Editable types and lifecycle statuses</p></div></div>
+          <div class="setting-row"><span>Types</span><div class="token-list"><b>e-learning</b><b>workshop</b><b>skill qualification</b><b>certified rank</b><button>+ Add</button></div></div>
+          <div class="setting-row"><span>Certificate status</span><div class="token-list"><b>Draft</b><b>Reserved</b><b>Issued</b><b>Voided</b><b>Expired</b></div></div>
+          <div class="setting-row"><span>Project status</span><div class="token-list"><b>Draft</b><b>Active</b><b>Locked</b><b>Archived</b></div></div>
+        </section>
+
+        <section class="settings-section" id="verification">
+          <div class="settings-section-head"><div><h2>Public Verification</h2><p>Fields shown when the public searches a certificate</p></div></div>
+          <div class="setting-row"><span>Visible fields</span><div class="check-list"><label><input type="checkbox" checked> Full name</label><label><input type="checkbox" checked> Course</label><label><input type="checkbox" checked> Issue date</label><label><input type="checkbox" checked> Certificate type</label><label><input type="checkbox" checked> Project</label></div></div>
+        </section>
+
+        <section class="settings-section" id="print">
+          <div class="settings-section-head"><div><h2>Print Defaults</h2><p>Applied before browser print</p></div></div>
+          <div class="setting-row"><label for="paper">Paper</label><select id="paper"><option>A4</option></select><small>Template controls portrait or landscape</small></div>
+          <div class="setting-row"><label for="margin">Margin</label><select id="margin"><option>None / Borderless</option></select><small>Background graphics enabled</small></div>
+        </section>
+
+        <section class="settings-section" id="api">
+          <div class="settings-section-head"><div><h2>API Modes & Scopes</h2><p>Defaults for newly created API clients</p></div><a class="secondary-action" href="api-clients.html">Manage Clients</a></div>
+          <div class="setting-row"><span>Issue modes</span><div class="token-list"><b>reserve_only</b><b>issue_immediate</b><b>issue_pending_review</b></div></div>
+          <div class="setting-row"><label for="limit">Default rate limit</label><input id="limit" type="number" value="120"><small>Requests per minute</small></div>
+        </section>
+
+        <section class="settings-section" id="brand">
+          <div class="settings-section-head"><div><h2>Brand & Notifications</h2><p>Public identity and operational alerts</p></div></div>
+          <div class="setting-row"><label for="issuer">Issuer name</label><input id="issuer" value="SolutionsIMPACT Certificate"><small>Shown on public verification</small></div>
+          <div class="setting-row"><label for="alert">Alert email</label><input id="alert" type="email" value="certificate@solutionsimpact.com"><small>API failures and issue alerts</small></div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
